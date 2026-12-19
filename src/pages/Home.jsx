@@ -1,3 +1,4 @@
+import IndiaTerritoryMap from '../components/IndiaTerritoryMap';
 import {
   ArrowRight,
   BadgeCheck,
@@ -90,6 +91,7 @@ const franchiseCards = [
   {
     title: 'Exclusive Monopoly Rights',
     text: 'Dedicated, conflict-free geographic territories for your business.',
+    map: true,
     image: '/images/franchise/monopoly-rights.webp',
     alt: 'India distribution territory visual representing exclusive monopoly rights',
     position: 'center',
@@ -640,16 +642,20 @@ export default function Home() {
               >
                 <div className="flex w-full flex-col">
                   <div className="relative h-[320px] overflow-hidden rounded-t-3xl bg-blue-50">
-                    <img
-                      src={item.image}
-                      alt={item.alt}
-                      width="1200"
-                      height="1200"
-                      loading="lazy"
-                      decoding="async"
-                      className="h-full w-full object-cover opacity-100 transition-all duration-500 group-hover:scale-105"
-                      style={{ imageRendering: 'auto', objectPosition: item.position }}
-                    />
+                    {item.map ? (
+                      <IndiaTerritoryMap className="transition-transform duration-500 group-hover:scale-105" />
+                    ) : (
+                      <img
+                        src={item.image}
+                        alt={item.alt}
+                        width="1200"
+                        height="1200"
+                        loading="lazy"
+                        decoding="async"
+                        className="h-full w-full object-cover opacity-100 transition-all duration-500 group-hover:scale-105"
+                        style={{ imageRendering: 'auto', objectPosition: item.position }}
+                      />
+                    )}
                   </div>
                   <div className="flex flex-1 flex-col p-6">
                     <span className="mb-4 h-1 w-12 rounded-full bg-gradient-to-r from-[#1E5AA8] to-cyan-400" />

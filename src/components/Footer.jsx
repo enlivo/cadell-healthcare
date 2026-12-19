@@ -17,14 +17,15 @@ export default function Footer() {
       <div className="container-pad grid gap-10 border-b border-white/10 py-14 md:grid-cols-[1.25fr_0.75fr_1fr]">
         <div>
           <div className="mb-5 flex w-fit flex-col items-start justify-center">
-            <img
-              src="/images/cadell-logo.png"
-              alt="Cadell Healthcare"
-              loading="lazy"
-              decoding="async"
-              className="w-[260px] max-w-full object-contain object-left opacity-95 transition-all duration-300 hover:opacity-100"
-              style={{ imageRendering: 'auto' }}
-            />
+            <div className="rounded-2xl bg-white px-5 py-3 shadow-[0_10px_30px_rgba(0,0,0,0.25)]">
+              <img
+                src="/images/cadell-logo.png"
+                alt="Cadell Healthcare Pvt. Ltd."
+                loading="lazy"
+                decoding="async"
+                className="h-[84px] w-auto max-w-full object-contain"
+              />
+            </div>
             <p className="mt-3 text-sm font-semibold tracking-[0.12em] text-blue-100">
               Caring • Commitment • Excellence
             </p>
